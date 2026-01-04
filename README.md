@@ -1,61 +1,77 @@
-# Front-End Components 🚀
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/placeholder/frontend-banner.png" alt="Front End Components" width="100%" />
+</p>
 
-A collection of **frontend mini projects** built using **HTML, CSS, JavaScript**, and a little **SCSS**.  
-Each project focuses on a specific UI component, animation, or small interactive feature to strengthen frontend fundamentals.
+<h1 align="center">🎨 Front-End Components</h1>
 
----
+<p align="center">
+  A curated collection of <b>interactive frontend projects</b> built with  
+  <b>HTML · CSS · JavaScript · SCSS</b>
+</p>
 
-## 📁 Projects Included
-
-| # | Project Name |
-|---|-------------|
-| 1 | To-Do List |
-| 2 | Calculator |
-| 3 | Wavy Login Form |
-| 4 | Random Quote Generator |
-| 5 | Random Color Changer |
-| 6 | QR Code Generator |
-| 7 | Stopwatch Timer |
-| 8 | Password Generator |
-| 9 | Responsive Navbar |
-| 10 | 404 Error Page |
-| 11 | Analog Clock |
-| 12 | Search Bar Animation |
-| 13 | Profile Card |
-| 14 | Music Loader |
-| 15 | Currency Converter |
-| 16 | Pricing Component |
-| 17 | Rock Paper Scissors |
-| 18 | Auto Text Effect Animation |
-| 19 | Heart Trail Animation |
-
-Each project is organized in its own folder with separate **HTML**, **CSS**, and **JavaScript** files.
+<p align="center">
+  <img src="https://img.shields.io/github/languages/top/hadiayaseen01/Front-End-Components?color=blue" />
+  <img src="https://img.shields.io/github/repo-size/hadiayaseen01/Front-End-Components" />
+  <img src="https://img.shields.io/github/last-commit/hadiayaseen01/Front-End-Components" />
+  <img src="https://img.shields.io/github/stars/hadiayaseen01/Front-End-Components?style=social" />
+</p>
 
 ---
 
-## 🛠️ Technologies Used
+## ✨ About This Repository
 
-- **HTML5**
-- **CSS3**
-- **JavaScript (ES6+)**
-- **SCSS**
-- Responsive Design
-- DOM Manipulation
+This repository is a **showcase of frontend creativity** —  
+small but powerful UI components, animations, and mini-apps designed to sharpen modern frontend development skills.
 
----
-
-## 🎯 Purpose of This Repository
-
-- Practice frontend fundamentals
-- Improve UI/UX skills
-- Build reusable components
-- Prepare for frontend developer roles
-- Create a personal frontend portfolio
+Each project focuses on:
+- UI/UX design
+- DOM manipulation
+- Animations & interactions
+- Clean and reusable code
 
 ---
 
-## ▶️ How to Run a Project
+## 🧩 Project Gallery
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/hadiayaseen01/Front-End-Components.git
+| # | Project | Description |
+|---|--------|-------------|
+| 01 | 📝 To-Do List | Task management with interactive UI |
+| 02 | 🧮 Calculator | Fully functional calculator |
+| 03 | 🌊 Wavy Login Form | Animated login UI |
+| 04 | 💬 Random Quote Generator | Dynamic quote generator |
+| 05 | 🎨 Random Color Changer | Color palette generator |
+| 06 | 🔳 QR Code Generator | Generates QR codes instantly |
+| 07 | ⏱️ Stopwatch Timer | Start, stop & reset timer |
+| 08 | 🔐 Password Generator | Secure password generator |
+| 09 | 📱 Responsive Navbar | Mobile-first navigation |
+| 10 | 🚫 404 Error Page | Creative error page |
+| 11 | 🕒 Analog Clock | Real-time clock |
+| 12 | 🔍 Search Bar Animation | Animated search UI |
+| 13 | 🧑 Profile Card | Stylish profile card |
+| 14 | 🎵 Music Loader | Animated music loader |
+| 15 | 💱 Currency Converter | Live currency conversion |
+| 16 | 💳 Pricing Component | Responsive pricing cards |
+| 17 | ✊✋✌ Rock Paper Scissors | Classic game UI |
+| 18 | ✍ Auto Text Effect | Typing animation |
+| 19 | ❤️ Heart Trail Animation | Mouse-trail animation |
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,sass,git,github" />
+</p>
+
+- **HTML5** – Semantic structure  
+- **CSS3 / SCSS** – Styling & animations  
+- **JavaScript (ES6+)** – Interactivity  
+- **Git & GitHub** – Version control  
+
+---
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/hadiayaseen01/Front-End-Components.git
+cd Front-End-Components
