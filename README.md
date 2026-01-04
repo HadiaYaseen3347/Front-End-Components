@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/placeholder/frontend-banner.png" alt="Front End Components" width="100%" />
-</p>
 
 <h1 align="center">🎨 Front-End Components</h1>
 
